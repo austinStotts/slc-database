@@ -1,0 +1,24 @@
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import App from './app.jsx';
+import Create from './CreateShow/Create.jsx';
+
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+let l = window.location
+console.log(l)
+
+if(l.pathname === "/create") {
+  root.render(
+    <React.StrictMode>
+      <Create />
+    </React.StrictMode>
+  );
+} else {
+  root.render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  );
+}
